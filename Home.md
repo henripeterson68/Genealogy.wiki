@@ -1,4 +1,4 @@
-# Welcome to the Smart serverless gedcom Genealogy Viewer wiki!
+# Welcome to the Smart Gedcom Genealogy Viewer wiki!
 ## The problems with current Genealogy apps
 I tested a lot of free and paid genealogy apps. These apps are interesting, but very offen they lack the following functionalities:
 1. The printout of the genealogy tree takes a lot of pages to display consequent genealogies (more than 100 individuals)
