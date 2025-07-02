@@ -1,4 +1,4 @@
-# Welcome to the Genealogy wiki!
+# Welcome to the Smart serverless gedcom Genealogy Viewer wiki!
 ## The problems with current Genealogy apps
 I tested a lot of free and paid genealogy apps. These apps are interesting, but very offen they lack the following functionalities:
 1. The printout of the genealogy tree takes a lot of pages to display consequent genealogies (more than 100 individuals)
@@ -10,3 +10,4 @@ I tested a lot of free and paid genealogy apps. These apps are interesting, but 
 7. Paid versions are not cheap and requires mostly monthly fees.
 8. Free versions are limited in functionality or in the number of individuals and are made publicly available.
 9. The import and export of gedcom data is not possible (ie proprietary gedcom properties).
+10. Most genealogy apps do not run locally but require a server (HTTP/HTTPS).
