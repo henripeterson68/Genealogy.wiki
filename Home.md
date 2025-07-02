@@ -21,21 +21,13 @@ I tested a lot of free and paid genealogy apps. These apps are interesting, but 
 6. Serverless app which runs locally on client (smartphone, tablet, laptop, desktop)
 7. Vanilla javascript without any external framework
 8. Open source, totally free without any restriction in number of individuals or number of searches or time limitation or registration
-9. Pub free, without cookies or spyware or any trafic analysis
+9. Pub free, without cookies or spyware or any trafic analysis.
 
 ##Limitations
 This project is provided on a best-effort basis, with no guarantees of completeness or correctness.
-
-Most GEDCOM 5.5.1 properties have been implemented,
-but not all tags are supported or fully parsed.
-
-You should always make a backup of your original GEDCOM file
-before using the application, to preserve the original data.
-
-Some features require a shell utility (e.g. bash, awk, or sed)
-to format or post-process data, especially when converting output files.
-
-External file access is restricted in some web browsers due to CORS (Cross-Origin Resource Sharing) limitations.
-This may prevent loading local .ged or multimedia files directly.
+- Most GEDCOM 5.5.1 properties have been implemented, but not all tags are supported or fully parsed.
+- You should always make a backup of your original GEDCOM file before using the application, to preserve the original data.
+- Some features require a shell utility (e.g. bash, awk, or sed) to format or post-process data, especially when converting output files.
+- External file access is restricted in some web browsers due to CORS (Cross-Origin Resource Sharing) limitations. This may prevent loading local .ged or multimedia files directly.
 
 
