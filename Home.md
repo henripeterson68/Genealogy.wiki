@@ -23,7 +23,7 @@ I tested a lot of free and paid genealogy apps. These apps are interesting, but 
 8. Open source, totally free without any restriction in number of individuals or number of searches or time limitation or registration
 9. Pub free, without cookies or spyware or any trafic analysis.
 
-##Limitations
+## Limitations
 This project is provided on a best-effort basis, with no guarantees of completeness or correctness.
 - Most GEDCOM 5.5.1 properties have been implemented, but not all tags are supported or fully parsed.
 - You should always make a backup of your original GEDCOM file before using the application, to preserve the original data.
