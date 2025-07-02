@@ -11,6 +11,7 @@ I tested a lot of free and paid genealogy apps. These apps are interesting, but 
 8. Free versions are limited in functionality or in the number of individuals and are made publicly available.
 9. The import and export of gedcom data is not possible (ie proprietary gedcom properties).
 10. Most genealogy apps do not run locally but require a server (HTTP/HTTPS).
+
 ## Expected functionalities
 1. Print the genealogy tree with a minimum of pages, ie maximum 6 pages A4 landscape for a tree of 250 individuals and 8 generations from the root family.
 2. Details of individuals directly accessibles from genealogy tree
@@ -21,3 +22,5 @@ I tested a lot of free and paid genealogy apps. These apps are interesting, but 
 7. Vanilla javascript without any external framework
 8. Open source, totally free without any restriction in number of individuals or number of searches or time limitation or registration
 9. Pub free, without cookies or spyware or any trafic analysis
+
+
